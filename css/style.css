@@ -59,8 +59,9 @@ body {
     z-index: 1;
 }
 
+/* quem segura a capa na tela é o pin do ScrollTrigger, não o sticky */
 .capa-painel {
-    position: sticky;
+    position: relative;
     top: 0;
     left: 0;
     width: 100%;
